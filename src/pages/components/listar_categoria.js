@@ -5,7 +5,7 @@ function ListaCategoria() {
   const [categorias, setCategorias] = useState([]);
 
   useEffect(() => {
-    Axios.get("http://localhost:3001/api/productos")
+    Axios.get("http://localhost:3002/api/productos")
       .then((res) => {
         const agrupadas = res.data.reduce((acc, prod) => {
           if (!acc[prod.category]) {
